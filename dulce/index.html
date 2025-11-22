@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dulce Pecado</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="img/vida.jpg">
+</head>
+
+<body>
+        <div class="sweet-rain-back"></div>
+        <div class="sweet-rain-front"></div>
+
+  <!-- PANTALLA PRINCIPAL -->
+  <section id="home" class="screen active">
+    <div class="blood-container"></div>
+
+    <h1 class="main-title animated-title vamp-title" id="vampTitle">
+        Dulce Pecado
+      </h1>
+      
+
+    <div class="menu-grid">
+      <button class="menu-button" onclick="showScreen('characters')">Ficha de Personajes</button>
+      <button class="menu-button" onclick="showScreen('data')">Datos Extra</button>
+      <a class="menu-button" href="playlist.html">Playlist</a>
+      <button class="menu-button" onclick="window.open('https://leidyherrera21.github.io/L.H/')">
+        Página de la autora
+      </button>
+    </div>
+  </section>
+
+  <!-- PERSONAJES -->
+  <section id="characters" class="screen">
+    <button class="back-button" onclick="goBack()">← Volver</button>
+
+    <h2 class="content-title">
+      <span class="silver-text">Mi Vida</span> con los <span class="dark-text">Sakamaki</span>
+    </h2>
+
+    <div class="character-grid">
+      <a href="personajes/emma.html" class="char-box">Emma Mukami</a>
+      <a href="personajes/ayato.html" class="char-box">Ayato Sakamaki</a>
+
+    </div>
+  </section>
+
+  <!-- DATOS EXTRA -->
+  <section id="data" class="screen">
+    <button class="back-button" onclick="goBack()">← Volver</button>
+
+    <h2 class="content-title">
+      <span class="silver-text">Datos</span> Extra
+    </h2>
+
+    <div class="data-grid">
+      <div class="data-box">
+        <strong>Mansión Mukami</strong>
+        <p>La mansión es un edificio grande con paredes exteriores anaranjadas y detalles en azul con motivos blancos.</p>
+        <button class="info-button" onclick="location.href='extra/mukami.html'">
+          Ver información de los Mukami
+        </button>
+      </div>
+
+      <div class="data-box">
+        <strong>Mansión Sakamaki</strong>
+        <p>La mansión está completamente aislada y oculta, rodeada por un denso bosque y a kilómetros de distancia del pueblo.</p>
+        <button class="info-button" onclick="location.href='extra/sakamaki.html'">
+          Ver información de los Sakamaki
+        </button>
+      </div>
+
+      <div class="data-box">
+        <strong>Academia Ryoutei</strong>
+        <p>Circula el rumor de que la academia está habitada por vampiros, un secreto que la protagonista descubre al conocer a sus compañeros de clase.</p>
+        <button class="info-button" onclick="location.href='extra/academia.html'">
+          Ver información de la Academia
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+  <script src="sweet.js"></script>
+
+</body>
+</html>

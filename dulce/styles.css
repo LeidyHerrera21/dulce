@@ -1,0 +1,245 @@
+/* ====== FUENTES “DULCE PECADO” ====== */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Poppins:wght@300;400;600&display=swap');
+
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== FONDO ELEGANTE OSCURO ====== */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #f5e9f0;
+  background: radial-gradient(circle at top, #8a3352 20%, #000 100%);
+  overflow-x: hidden;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Brillo suave rosado */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle, rgba(255, 90, 150, 0.15), transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Efecto de partículas rosadas suaves */
+body::after {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url("https://www.transparenttextures.com/patterns/cubes.png");
+  opacity: 0.08;
+  z-index: 0;
+}
+
+/* ====== PANTALLAS ====== */
+.screen {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+  animation: fadeIn 1s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.screen.active {
+  display: flex;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== TÍTULO PRINCIPAL “DULCE PECADO” ====== */
+.main-title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  color: #ffb9d8;
+  text-shadow: 0 0 15px #ff2f72a4, 0 0 30px #c40047a4;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+/* ====== SUBTÍTULOS ====== */
+.content-title {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.8rem, 5vw, 2.7rem);
+  color: #ffddea;
+  text-shadow: 0 0 12px #ef3f8b55;
+  margin-bottom: 25px;
+}
+
+/* ====== BOTONES ====== */
+.menu-button, .action-button, .author-btn {
+  background: rgba(255, 60, 120, 0.15);
+  color: #ffddea;
+  border: 1px solid #ff5faa;
+  border-radius: 12px;
+  padding: 15px 25px;
+  font-family: "Playfair Display", serif;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  backdrop-filter: blur(12px);
+}
+
+.menu-button:hover,
+.action-button:hover,
+.author-btn:hover {
+  background: rgba(255, 60, 120, 0.35);
+  box-shadow: 0 0 25px #ff5faa;
+  transform: translateY(-3px);
+}
+
+/* ====== BOTÓN VOLVER ====== */
+.back-button {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(140, 0, 40, 0.2);
+  border: 1px solid #ff4a8f;
+  border-radius: 8px;
+  padding: 10px 20px;
+  color: #ffddea;
+  font-size: 1.1rem;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background: rgba(253, 0, 84, 0.747);
+  box-shadow: 0 0 15px #ff4a8f;
+  transform: translateX(-4px);
+}
+
+/* ====== CUADROS DE PERSONAJES ====== */
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+.char-box {
+  display: block;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #2b0e19, #18060b);
+  border: 1px solid #f11c6ec9;
+  color: #ffdde9;
+  text-decoration: none;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  box-shadow: 0 0 12px #00000060;
+  transition: .3s;
+}
+
+.char-box:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 0 18px #ff4a8f90;
+  border-color: #ff7ab7;
+}
+
+/* ====== PLAYLIST CARD ====== */
+.playlist-card {
+  background: rgba(255, 40, 120, 0.12);
+  border: 1px solid #ff5faa;
+  border-radius: 14px;
+  padding: 20px;
+  width: 320px;
+  max-width: 100%;
+  text-align: center;
+  box-shadow: 0 0 15px #ff5faa40;
+  transition: .3s;
+}
+
+.playlist-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #ff5faa;
+}
+
+.playlist-card h3 {
+  font-family: "Playfair Display", serif;
+  color: #ffddea;
+  margin-bottom: 10px;
+}
+
+.spotify-embed {
+  border-radius: 10px;
+  width: 100%;
+  height: 80px;
+  border: none;
+  margin-bottom: 12px;
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .character-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  }
+}
+
+
+/* === CAPAS DE LLUVIA === */
+.sweet-rain-back {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0; /* Detrás de todo */
+}
+
+.sweet-rain-front {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10; /* Frente a todo */
+}
+
+/* Asegurar que el título esté en medio */
+#vampTitle {
+    position: relative;
+    z-index: 5; /* Entre ambos layers */
+}
+
+/* Dulces kawaii */
+.sweet-item {
+    position: absolute;
+    top: -60px;
+    animation: fall 6s linear infinite;
+    font-size: 30px;
+    filter: drop-shadow(0 0 5px #ff80c7);
+    opacity: 0.9;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(120vh) rotate(360deg);
+        opacity: 0.7;
+    }
+}
